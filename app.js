@@ -5,7 +5,7 @@
   const page = document.body.dataset.page;
   const LANG = { es: "Spanish", en: "English" };
   const AREAS = ["immigration", "housing", "citizenship", "labor"];
-  const REPO = "https://github.com/jm-contreras/isoglot"; // moves to a project organization before going public
+  const REPO = "https://github.com/isoglot/isoglot"; // main repo moves here before going public (Dec 13)
   const LOGIN = "Mockup: log in is not built yet.";
   const SIGNUP = "Mockup: we would review your request and get in touch.";
   const EXAMPLE_IDS = ["imm-L09", "hou-L06", "cit-L08", "lab-L05"]; // one public client question per topic
